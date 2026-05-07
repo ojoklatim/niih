@@ -30,7 +30,7 @@ This project is optimized for **Cloudflare Pages** using the Next.js App Router.
 3.  **Build Settings**:
     *   **Framework Preset**: `None` (or `Next.js (App Router)`)
     *   **Build Command**: `npx @cloudflare/next-on-pages@1`
-    *   **Build Output Directory**: `.vercel/output`
+    *   **Build Output Directory**: `.vercel/output/static`
     *   **Node.js Version**: `18+` (Recommended)
 4.  **Compatibility Flags**:
     *   **IMPORTANT**: Go to **Settings** > **Functions** > **Compatibility Flags**.

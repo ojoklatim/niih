@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Public_Sans, Newsreader } from "next/font/google";
+import { Public_Sans, Newsreader, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
 import Navbar from "@/components/Navbar";
@@ -12,6 +12,11 @@ const publicSans = Public_Sans({
 
 const newsreader = Newsreader({
   variable: "--font-newsreader",
+  subsets: ["latin"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
 });
 
@@ -28,7 +33,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${publicSans.variable} ${newsreader.variable} h-full antialiased`}
+      className={`${publicSans.variable} ${newsreader.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
         <Navbar />
